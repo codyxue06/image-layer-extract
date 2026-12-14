@@ -1,0 +1,11 @@
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+.env*
+!.env.example
+# job outputs
+*.psd
+jimeng_log/
+jimeng_plan.json
+raw/
